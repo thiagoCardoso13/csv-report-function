@@ -1,0 +1,44 @@
+# CSV report function: plan
+
+Upload a CSV file, a serverless function processes it, and you get back a PDF report with
+summary statistics and charts.
+
+## Goal
+
+Show serverless and cloud skills with something that can be tried in a browser.
+Everything must be free and must not require a payment card.
+
+## Hosting decision
+
+- **Handler:** written for AWS Lambda (HTTP event in, response out) and run locally in the
+  official AWS Lambda Python container image.
+- **Live demo:** Vercel Python function (free plan), calling the same core code.
+- **Not claimed:** the project is not deployed to AWS, because opening an AWS or Azure
+  account may require a payment card. The README must say so.
+- **Open:** Azure for Students needs no card but depends on academic verification. If it
+  becomes available, an Azure Functions adapter can be added.
+
+## Architecture
+
+```
+browser -> HTTP adapter (Lambda | Vercel) -> core: validate -> analyse -> render PDF
+```
+
+The core is plain Python with no cloud imports. Adapters only translate requests and
+responses. Files are processed in memory and never stored.
+
+## Phases
+
+0. Skeleton: package, Lambda handler with a health check, tests, CI.
+1. Core: read and validate CSV (size and row limits, delimiter and encoding detection,
+   clear error messages).
+2. Analysis: column types, summary statistics, missing values.
+3. PDF report with charts.
+4. Upload over HTTP in the Lambda handler, tested in the Lambda container image.
+5. Web page and Vercel deployment.
+6. Present: README, diagram, demo GIF, portfolio, LinkedIn.
+
+## To verify before relying on it
+
+- Vercel request body and bundle size limits for Python functions, and the plan terms.
+- Size of the PDF and chart libraries inside both runtimes.
