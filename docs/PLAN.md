@@ -36,7 +36,9 @@ responses. Files are processed in memory and never stored.
 2. Analysis: column types, summary statistics, missing values. Done. A column is a number
    or a date only if every present value parses; ambiguous dates are read day first; values
    with currency or percent signs stay text.
-3. PDF report with charts.
+3. PDF report with charts. Done with ReportLab only (about 23 MB installed with its
+   dependencies on macOS arm64, measured 2026-11-29). Characters outside Windows-1252
+   show as "?" because the built-in PDF fonts do not cover them.
 4. Upload over HTTP in the Lambda handler, tested in the Lambda container image.
 5. Web page and Vercel deployment.
 6. Present: README, diagram, demo GIF, portfolio, LinkedIn.
@@ -45,4 +47,5 @@ responses. Files are processed in memory and never stored.
 
 - Vercel plan terms. Limits seen on 2026-11-29 (search summary of the Vercel docs, to be
   confirmed in phase 5): request and response bodies 4.5 MB by default.
-- Size of the PDF and chart libraries inside both runtimes.
+- Installed size of ReportLab inside the Linux runtimes, and time and memory for the
+  largest accepted file.

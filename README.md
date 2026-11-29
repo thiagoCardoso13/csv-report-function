@@ -3,7 +3,7 @@
 Upload a CSV file and get back a PDF report with summary statistics and charts, produced by
 a serverless function.
 
-**Status:** CSV reading, validation and column analysis done; no report yet. See the [plan](docs/PLAN.md).
+**Status:** the PDF report works from the command line; no web upload yet. See the [plan](docs/PLAN.md).
 
 ## Run the tests
 
@@ -13,3 +13,12 @@ python3.12 -m venv .venv
 .venv/bin/ruff check .
 .venv/bin/pytest -q
 ```
+
+## Try it locally
+
+```bash
+PYTHONPATH=src .venv/bin/python -m csv_report examples/sales.csv report.pdf
+```
+
+`examples/sales.csv` is made-up data. Characters outside Windows-1252 appear as "?" in the
+report.
