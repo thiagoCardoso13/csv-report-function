@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSV report function</title>
+  <meta name="description" content="Upload a CSV file and get a PDF report with statistics and charts.">
+  <style>
+    :root { color-scheme: light dark; --accent: #2a78d6; --line: #8886; }
+    body { font: 1rem/1.5 system-ui, sans-serif; max-width: 36rem; margin: 0 auto; padding: 2rem 1rem; }
+    h1 { font-size: 1.6rem; }
+    form { border: 1px solid var(--line); border-radius: 12px; padding: 1.25rem; }
+    input[type=file] { display: block; width: 100%; margin: .5rem 0 1rem; }
+    button { font: inherit; border-radius: 8px; padding: .5rem 1rem; cursor: pointer;
+             border: 1px solid var(--accent); background: var(--accent); color: #fff; }
+    button.secondary { background: transparent; color: inherit; }
+    button:disabled { opacity: .5; cursor: default; }
+    #status { min-height: 1.5rem; margin: 1rem 0 0; }
+    #status.error { color: #d03b3b; }
+    small { opacity: .75; }
+  </style>
+</head>
+<body>
+  <h1>CSV to PDF report</h1>
+  <p>Upload a CSV file. A serverless Python function reads it and returns a PDF with the
+     column types, summary statistics, missing values and charts.</p>
+
+  <form id="form">
+    <label for="file">CSV file (up to 4 MB, 50,000 rows, 50 columns)</label>
+    <input id="file" type="file" accept=".csv,.tsv,.txt,text/csv" required>
+    <button type="submit">Create report</button>
+    <button type="button" class="secondary" id="example">Try the example</button>
+    <p id="status" role="status"></p>
+    <p><a id="download" hidden>Download the report</a></p>
+  </form>
+
+  <p><small>Files are processed in memory and not saved by this application. This is a
+     demo on free hosting: do not upload personal or confidential data. The example file
+     contains made-up data.</small></p>
+
+  <script>
+    const MAX_BYTES = 4000000;
+    const form = document.getElementById("form");
+    const status = document.getElementById("status");
+    const link = document.getElementById("download");
+    const buttons = form.querySelectorAll("button");
+
+    function show(message, isError = false) {
+      status.textContent = message;
+      status.className = isError ? "error" : "";
+    }
+
+    async function createReport(blob, name) {
+      URL.revokeObjectURL(link.href);
+      link.hidden = true;
+      if (blob.size > MAX_BYTES) return show("The file is too large: the limit is 4 MB.", true);
+      buttons.forEach((button) => (button.disabled = true));
+      show("Creating the report…");
+      try {
+        const response = await fetch("/api/report?filename=" + encodeURIComponent(name), {
+          method: "POST",
+          headers: { "content-type": "application/octet-stream" },
+          body: blob,
+        });
+        if (!response.ok) {
+          const body = await response.json().catch(() => ({}));
+          return show(body.error || `The request failed (${response.status}).`, true);
+        }
+        link.href = URL.createObjectURL(await response.blob());
+        link.download = name.replace(/\.[^.]*$/, "") + ".pdf";
+        link.hidden = false;
+        show("Report ready.");
+      } catch {
+        show("Could not reach the server. Try again.", true);
+      } finally {
+        buttons.forEach((button) => (button.disabled = false));
+      }
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const file = document.getElementById("file").files[0];
+      createReport(file, file.name);
+    });
+
+    document.getElementById("example").addEventListener("click", async () => {
+      const response = await fetch("/sales.csv");
+      if (!response.ok) return show("Could not load the example.", true);
+      createReport(await response.blob(), "sales.csv");
+    });
+  </script>
+</body>
+</html>

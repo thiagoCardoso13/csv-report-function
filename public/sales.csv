@@ -1,0 +1,301 @@
+date;shop;product;units;unit_price;note
+15/06/2026;Torrevieja;croissant;4;1,07;
+18/02/2026;Elche;water;14;0,94;
+11/08/2026;Elche;coffee;6;2,84;promo
+31/01/2026;Elche;coffee;38;4,31;N/A
+23/07/2026;Alicante;bread;36;3,98;
+29/05/2026;Alicante;water;8;2,91;promo
+03/04/2026;Alicante;juice;7;2,83;
+02/02/2026;Elche;water;14;2,64;N/A
+07/08/2026;Torrevieja;water;30;2,14;
+08/05/2026;Alicante;bread;37;1,91;
+11/09/2026;Torrevieja;juice;39;4,43;
+02/03/2026;Torrevieja;coffee;22;1,36;N/A
+08/09/2026;Elche;croissant;5;3,63;promo
+10/06/2026;Santa Pola;water;32;2,95;
+22/08/2026;Elche;juice;31;3,38;
+03/02/2026;Santa Pola;croissant;37;4,47;
+17/08/2026;Torrevieja;croissant;23;0,88;
+25/08/2026;Alicante;water;8;2,63;
+22/04/2026;Alicante;croissant;16;2,27;
+12/09/2026;Alicante;sandwich;26;2,83;
+12/03/2026;Santa Pola;croissant;27;4,45;promo
+14/07/2026;Alicante;bread;12;1,36;
+30/04/2026;Torrevieja;water;12;1,77;
+03/01/2026;Torrevieja;water;24;3,06;
+13/06/2026;Elche;sandwich;36;2,25;
+24/07/2026;Elche;sandwich;26;1,03;promo
+04/02/2026;Torrevieja;coffee;8;2,06;
+27/01/2026;Elche;water;10;2,79;
+06/07/2026;Elche;bread;14;3,07;N/A
+18/03/2026;Santa Pola;water;24;2,55;
+01/03/2026;Torrevieja;sandwich;31;1,95;promo
+15/03/2026;Santa Pola;croissant;17;2,57;
+24/03/2026;Elche;coffee;34;2,14;N/A
+14/01/2026;Santa Pola;croissant;6;3,38;N/A
+14/05/2026;Santa Pola;coffee;23;3,66;N/A
+15/09/2026;Alicante;water;13;3,78;
+25/07/2026;Alicante;water;32;2,12;
+15/01/2026;Santa Pola;sandwich;17;1,52;
+26/06/2026;Santa Pola;juice;6;1,62;promo
+27/04/2026;Alicante;juice;14;2,59;promo
+01/01/2026;Santa Pola;croissant;6;3,89;promo
+03/03/2026;Alicante;sandwich;12;2,41;promo
+20/06/2026;Torrevieja;sandwich;26;3,55;
+13/02/2026;Alicante;coffee;2;1,36;
+27/08/2026;Torrevieja;croissant;23;1,38;
+09/03/2026;Elche;croissant;7;2,75;
+13/03/2026;Alicante;coffee;2;1,73;promo
+30/05/2026;Alicante;water;21;1,76;N/A
+03/08/2026;Elche;croissant;23;4,12;
+22/09/2026;Alicante;water;10;2,74;promo
+10/01/2026;Alicante;water;1;3,67;promo
+18/03/2026;Alicante;sandwich;40;3,48;
+01/02/2026;Torrevieja;bread;36;1,01;
+08/04/2026;Elche;bread;33;2,47;
+15/01/2026;Torrevieja;juice;40;4,40;
+20/09/2026;Santa Pola;sandwich;33;2,77;
+02/09/2026;Alicante;croissant;34;4,04;N/A
+13/05/2026;Alicante;sandwich;9;2,34;N/A
+20/07/2026;Santa Pola;bread;16;2,38;promo
+19/04/2026;Elche;coffee;24;1,33;
+12/03/2026;Alicante;croissant;7;2,27;promo
+07/09/2026;Alicante;coffee;28;4,48;
+26/07/2026;Torrevieja;coffee;23;1,98;
+07/07/2026;Santa Pola;water;30;2,43;
+10/01/2026;Santa Pola;water;40;1,89;promo
+02/02/2026;Alicante;bread;6;1,78;
+21/01/2026;Santa Pola;coffee;28;3,94;
+13/05/2026;Alicante;water;33;2,91;promo
+17/06/2026;Santa Pola;bread;12;2,37;
+07/02/2026;Elche;croissant;6;3,77;
+12/02/2026;Alicante;bread;17;3,99;N/A
+21/08/2026;Santa Pola;water;27;4,23;
+18/05/2026;Alicante;bread;34;3,43;N/A
+26/02/2026;Santa Pola;bread;12;1,55;
+09/06/2026;Alicante;juice;29;2,65;
+02/04/2026;Santa Pola;bread;17;0,94;
+10/01/2026;Alicante;water;31;1,71;N/A
+17/08/2026;Torrevieja;croissant;32;2,82;
+21/07/2026;Santa Pola;croissant;14;4,44;N/A
+25/06/2026;Alicante;sandwich;23;4,43;
+08/03/2026;Elche;croissant;17;2,39;
+29/01/2026;Torrevieja;water;19;3,02;
+31/05/2026;Torrevieja;coffee;11;1,80;
+02/01/2026;Santa Pola;juice;36;2,00;
+18/01/2026;Alicante;juice;12;0,80;
+15/07/2026;Torrevieja;juice;33;3,23;
+08/05/2026;Elche;bread;17;3,82;N/A
+15/03/2026;Elche;sandwich;2;1,91;promo
+30/04/2026;Alicante;croissant;39;2,24;
+16/06/2026;Alicante;juice;40;3,18;promo
+23/01/2026;Torrevieja;croissant;33;1,32;N/A
+26/09/2026;Elche;croissant;38;3,75;N/A
+28/04/2026;Elche;bread;9;3,16;
+23/02/2026;Torrevieja;water;4;3,12;promo
+06/05/2026;Santa Pola;bread;30;3,75;promo
+15/09/2026;Elche;croissant;34;1,04;N/A
+31/08/2026;Elche;juice;16;3,50;
+16/04/2026;Torrevieja;sandwich;25;1,08;
+28/05/2026;Alicante;bread;39;1,35;
+11/05/2026;Alicante;bread;31;1,02;
+18/05/2026;Alicante;croissant;32;1,88;
+22/09/2026;Torrevieja;sandwich;30;3,64;
+13/04/2026;Elche;sandwich;2;1,87;
+09/02/2026;Torrevieja;juice;25;1,58;N/A
+18/04/2026;Elche;coffee;34;1,77;
+04/07/2026;Santa Pola;bread;24;1,66;
+06/09/2026;Elche;coffee;1;4,31;promo
+19/08/2026;Santa Pola;croissant;10;2,34;promo
+12/07/2026;Elche;juice;1;2,00;
+23/06/2026;Elche;coffee;1;4,14;promo
+29/05/2026;Santa Pola;bread;26;2,24;
+09/02/2026;Torrevieja;juice;4;1,84;
+27/01/2026;Alicante;coffee;18;2,41;
+11/06/2026;Santa Pola;sandwich;2;3,80;
+24/07/2026;Alicante;croissant;6;0,98;N/A
+30/07/2026;Alicante;croissant;19;2,60;promo
+07/03/2026;Torrevieja;sandwich;22;1,84;
+11/05/2026;Torrevieja;croissant;16;1,91;
+21/07/2026;Alicante;croissant;11;1,08;
+14/09/2026;Alicante;sandwich;22;4,49;promo
+19/08/2026;Alicante;water;13;1,70;promo
+31/03/2026;Elche;juice;16;2,16;
+14/04/2026;Torrevieja;sandwich;27;3,56;
+18/04/2026;Santa Pola;juice;4;2,64;promo
+04/07/2026;Alicante;bread;18;4,12;
+16/07/2026;Torrevieja;sandwich;20;3,94;promo
+12/01/2026;Elche;sandwich;31;4,38;
+08/09/2026;Elche;sandwich;34;3,97;
+18/08/2026;Elche;coffee;10;1,36;
+25/02/2026;Elche;water;3;0,81;promo
+06/03/2026;Elche;croissant;20;4,36;
+09/05/2026;Torrevieja;croissant;8;1,17;N/A
+03/06/2026;Alicante;sandwich;17;1,63;N/A
+01/01/2026;Santa Pola;sandwich;18;4,35;
+05/05/2026;Alicante;water;16;0,91;promo
+30/07/2026;Elche;bread;13;2,64;
+04/08/2026;Santa Pola;coffee;28;4,22;
+27/04/2026;Elche;croissant;22;3,46;promo
+05/07/2026;Alicante;bread;19;3,53;promo
+16/09/2026;Alicante;sandwich;13;1,95;
+10/04/2026;Torrevieja;coffee;17;3,61;
+01/06/2026;Torrevieja;water;12;4,12;
+06/09/2026;Elche;water;10;4,21;promo
+28/01/2026;Elche;water;10;2,34;
+31/01/2026;Torrevieja;sandwich;21;3,51;
+10/02/2026;Santa Pola;coffee;12;3,21;
+26/09/2026;Elche;juice;25;3,90;promo
+19/06/2026;Alicante;bread;1;1,09;promo
+11/02/2026;Torrevieja;bread;36;4,37;
+17/04/2026;Santa Pola;juice;28;1,12;promo
+31/08/2026;Santa Pola;water;29;1,51;
+06/07/2026;Elche;croissant;27;1,72;promo
+27/07/2026;Torrevieja;bread;30;1,03;
+01/02/2026;Alicante;croissant;5;4,12;
+23/06/2026;Santa Pola;juice;40;0,96;
+12/06/2026;Santa Pola;bread;39;4,19;
+03/02/2026;Alicante;bread;31;3,45;
+27/08/2026;Santa Pola;sandwich;32;1,29;promo
+12/09/2026;Elche;croissant;20;3,84;
+19/03/2026;Alicante;juice;21;2,50;N/A
+10/02/2026;Alicante;sandwich;11;1,72;N/A
+03/02/2026;Torrevieja;water;35;2,01;
+07/08/2026;Elche;juice;40;1,11;
+19/02/2026;Torrevieja;croissant;29;1,44;promo
+10/03/2026;Torrevieja;water;16;3,57;promo
+04/03/2026;Santa Pola;juice;37;1,79;
+11/05/2026;Alicante;sandwich;16;1,49;
+01/05/2026;Santa Pola;water;13;2,01;
+22/07/2026;Alicante;water;34;1,66;
+21/02/2026;Elche;bread;1;2,56;promo
+29/04/2026;Santa Pola;bread;19;1,66;promo
+26/01/2026;Alicante;bread;24;2,70;
+02/04/2026;Santa Pola;croissant;1;1,19;promo
+29/06/2026;Elche;juice;22;1,32;
+15/04/2026;Elche;water;14;3,81;
+17/06/2026;Santa Pola;coffee;40;1,96;promo
+15/04/2026;Torrevieja;water;31;1,03;
+21/02/2026;Alicante;croissant;35;1,14;promo
+25/03/2026;Santa Pola;sandwich;19;3,27;promo
+02/08/2026;Santa Pola;croissant;37;4,07;
+01/08/2026;Elche;juice;13;2,25;promo
+27/07/2026;Elche;sandwich;11;2,37;
+16/02/2026;Santa Pola;sandwich;11;1,28;promo
+27/01/2026;Alicante;croissant;26;1,13;N/A
+09/07/2026;Alicante;coffee;23;1,85;N/A
+24/09/2026;Elche;bread;25;2,61;
+12/04/2026;Alicante;bread;31;1,96;
+18/07/2026;Alicante;croissant;15;3,10;
+11/04/2026;Alicante;water;14;0,95;promo
+23/09/2026;Torrevieja;juice;8;1,35;
+09/04/2026;Elche;croissant;21;1,24;
+22/08/2026;Santa Pola;croissant;27;1,94;N/A
+08/05/2026;Torrevieja;croissant;24;2,45;promo
+13/08/2026;Elche;bread;40;4,45;
+27/08/2026;Torrevieja;water;30;3,90;
+31/08/2026;Elche;bread;9;2,13;promo
+07/07/2026;Torrevieja;water;33;3,23;
+21/01/2026;Elche;croissant;21;3,68;
+19/09/2026;Elche;water;25;3,22;
+11/03/2026;Elche;water;8;1,52;
+09/09/2026;Alicante;croissant;15;1,04;
+29/06/2026;Santa Pola;coffee;21;4,12;N/A
+21/05/2026;Alicante;juice;33;4,37;promo
+03/09/2026;Santa Pola;water;33;1,68;
+10/07/2026;Alicante;coffee;26;1,40;
+23/05/2026;Torrevieja;coffee;17;1,23;
+25/01/2026;Torrevieja;water;34;2,95;
+23/02/2026;Torrevieja;croissant;24;1,78;
+08/07/2026;Alicante;juice;22;3,63;N/A
+15/08/2026;Alicante;water;4;1,90;
+22/09/2026;Santa Pola;croissant;38;4,24;
+10/06/2026;Elche;coffee;10;1,88;
+10/08/2026;Santa Pola;bread;9;2,61;promo
+24/01/2026;Elche;bread;37;2,11;
+24/02/2026;Santa Pola;water;15;2,33;N/A
+04/06/2026;Alicante;coffee;24;3,11;N/A
+01/09/2026;Alicante;bread;16;3,42;
+19/08/2026;Elche;croissant;10;4,02;
+19/05/2026;Santa Pola;bread;4;3,19;promo
+29/06/2026;Torrevieja;water;34;3,51;N/A
+08/05/2026;Elche;bread;4;2,77;
+27/07/2026;Alicante;coffee;4;4,17;
+23/02/2026;Alicante;coffee;27;1,54;
+17/09/2026;Alicante;water;20;1,04;promo
+25/01/2026;Elche;sandwich;28;3,56;promo
+27/08/2026;Torrevieja;coffee;15;4,49;
+14/05/2026;Elche;bread;22;4,10;
+15/05/2026;Santa Pola;croissant;36;3,31;
+25/09/2026;Santa Pola;croissant;14;1,12;
+17/09/2026;Alicante;juice;16;3,91;
+14/04/2026;Santa Pola;coffee;25;2,02;
+03/05/2026;Torrevieja;sandwich;34;3,38;promo
+14/01/2026;Alicante;water;20;3,72;promo
+20/07/2026;Elche;water;11;1,34;N/A
+14/01/2026;Elche;water;11;2,08;
+14/03/2026;Elche;bread;9;3,36;
+22/01/2026;Elche;bread;38;3,62;
+13/04/2026;Elche;croissant;25;1,20;N/A
+16/04/2026;Elche;bread;3;4,31;
+14/02/2026;Torrevieja;bread;9;1,16;
+15/04/2026;Santa Pola;juice;28;1,77;
+29/06/2026;Santa Pola;bread;24;4,17;
+15/09/2026;Santa Pola;water;2;3,72;promo
+16/01/2026;Elche;juice;31;3,41;promo
+21/04/2026;Santa Pola;coffee;28;0,80;
+14/04/2026;Elche;bread;23;2,62;
+09/09/2026;Torrevieja;water;23;4,34;
+21/09/2026;Alicante;juice;14;4,27;
+29/04/2026;Alicante;bread;6;2,61;promo
+23/02/2026;Santa Pola;bread;26;4,24;
+14/02/2026;Elche;juice;14;1,92;promo
+08/08/2026;Alicante;sandwich;15;4,29;N/A
+06/03/2026;Elche;juice;38;2,01;N/A
+21/03/2026;Santa Pola;coffee;30;2,42;promo
+12/05/2026;Alicante;coffee;22;2,51;N/A
+02/05/2026;Alicante;juice;20;3,59;N/A
+21/03/2026;Alicante;croissant;21;3,03;
+28/06/2026;Alicante;juice;13;1,76;
+22/02/2026;Elche;coffee;25;1,36;
+17/03/2026;Santa Pola;sandwich;18;1,53;
+24/02/2026;Alicante;sandwich;30;0,93;
+24/07/2026;Alicante;water;19;2,51;promo
+14/03/2026;Torrevieja;bread;16;4,16;
+09/08/2026;Torrevieja;coffee;38;3,95;N/A
+03/04/2026;Torrevieja;sandwich;21;1,76;
+20/02/2026;Alicante;sandwich;11;1,73;promo
+05/08/2026;Torrevieja;bread;40;3,98;promo
+23/09/2026;Santa Pola;bread;25;3,88;
+24/02/2026;Santa Pola;water;14;1,40;
+13/04/2026;Santa Pola;bread;37;2,49;N/A
+15/04/2026;Elche;croissant;24;2,73;promo
+30/07/2026;Alicante;croissant;12;2,25;promo
+04/03/2026;Santa Pola;croissant;4;1,73;N/A
+15/07/2026;Elche;bread;5;2,35;promo
+04/08/2026;Santa Pola;bread;15;1,92;
+25/07/2026;Alicante;sandwich;30;1,58;N/A
+08/03/2026;Alicante;sandwich;36;3,47;
+16/03/2026;Torrevieja;sandwich;19;3,61;
+06/03/2026;Santa Pola;coffee;18;3,41;promo
+10/05/2026;Alicante;sandwich;1;3,78;promo
+24/05/2026;Alicante;croissant;20;1,99;
+06/09/2026;Elche;croissant;24;1,37;promo
+05/06/2026;Elche;bread;37;4,15;promo
+13/03/2026;Santa Pola;croissant;38;0,86;N/A
+06/01/2026;Elche;croissant;19;1,73;
+21/02/2026;Alicante;coffee;12;3,67;N/A
+27/06/2026;Alicante;sandwich;35;1,42;
+16/02/2026;Santa Pola;coffee;32;3,36;N/A
+10/02/2026;Elche;water;8;1,78;promo
+30/04/2026;Torrevieja;sandwich;36;1,02;
+28/08/2026;Torrevieja;coffee;32;1,41;
+04/01/2026;Santa Pola;sandwich;37;2,64;
+01/06/2026;Santa Pola;sandwich;27;4,50;promo
+08/02/2026;Santa Pola;croissant;2;0,88;
+24/01/2026;Elche;water;31;2,59;
+15/03/2026;Alicante;croissant;27;3,11;
+23/06/2026;Santa Pola;juice;31;3,68;
+18/04/2026;Torrevieja;juice;28;1,73;
+27/01/2026;Santa Pola;juice;32;2,29;
+15/09/2026;Santa Pola;coffee;32;3,73;

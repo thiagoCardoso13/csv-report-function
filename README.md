@@ -4,7 +4,7 @@ Upload a CSV file and get back a PDF report with summary statistics and charts, 
 a serverless function.
 
 **Status:** the PDF report works from the command line and through the Lambda handler
-(tested locally, not deployed to AWS); no web page yet. See the [plan](docs/PLAN.md).
+(tested locally, not deployed to AWS). A web page for uploads is ready to deploy on Vercel. See the [plan](docs/PLAN.md).
 
 ## Run the tests
 
@@ -35,3 +35,12 @@ runs it with the image's built-in emulator and sends requests to it:
 
 The function answers `GET /health` and `POST /report?filename=name.csv` (CSV file as the
 raw body; the response is the PDF). It has not been deployed to AWS.
+
+## Run the web page locally
+
+```bash
+.venv/bin/python scripts/dev_server.py
+```
+
+Then open http://127.0.0.1:8000. The script stands in for Vercel: it serves `public/` and
+sends uploads to the function in `api/report.py`.
