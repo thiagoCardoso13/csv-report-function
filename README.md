@@ -3,7 +3,7 @@
 Upload a CSV file and get back a PDF report with summary statistics and charts, produced by
 a serverless function.
 
-**Status:** skeleton only (health check). See the [plan](docs/PLAN.md).
+**Status:** CSV reading and validation done; no report yet. See the [plan](docs/PLAN.md).
 
 ## Run the tests
 

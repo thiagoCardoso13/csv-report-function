@@ -31,7 +31,8 @@ responses. Files are processed in memory and never stored.
 
 0. Skeleton: package, Lambda handler with a health check, tests, CI.
 1. Core: read and validate CSV (size and row limits, delimiter and encoding detection,
-   clear error messages).
+   clear error messages). Done: 4 MB, 50,000 rows, 50 columns; UTF-8, UTF-16 with BOM or
+   Windows-1252; comma, semicolon, tab or pipe.
 2. Analysis: column types, summary statistics, missing values.
 3. PDF report with charts.
 4. Upload over HTTP in the Lambda handler, tested in the Lambda container image.
@@ -40,5 +41,6 @@ responses. Files are processed in memory and never stored.
 
 ## To verify before relying on it
 
-- Vercel request body and bundle size limits for Python functions, and the plan terms.
+- Vercel plan terms. Limits seen on 2026-11-29 (search summary of the Vercel docs, to be
+  confirmed in phase 5): request and response bodies 4.5 MB by default.
 - Size of the PDF and chart libraries inside both runtimes.
