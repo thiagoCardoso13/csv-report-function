@@ -46,7 +46,8 @@ responses. Files are processed in memory and never stored.
 5. Web page and Vercel deployment. Page (`public/`) and function (`api/report.py`) work with
    the local stand-in server. Deployed on 2026-11-29 to https://csv-report-function.vercel.app;
    checked online: example report, 400 and 413 errors, a 50,000 row file (about 1.7 s).
-6. Present: README, diagram, demo GIF, portfolio, LinkedIn.
+6. Present: README, diagram, demo GIF, portfolio, LinkedIn. Done on 2026-11-29, except the
+   LinkedIn post, which still has to be scheduled.
 
 ## To verify before relying on it
 
