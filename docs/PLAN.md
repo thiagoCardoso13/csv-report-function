@@ -39,7 +39,10 @@ responses. Files are processed in memory and never stored.
 3. PDF report with charts. Done with ReportLab only (about 23 MB installed with its
    dependencies on macOS arm64, measured 2026-11-29). Characters outside Windows-1252
    show as "?" because the built-in PDF fonts do not cover them.
-4. Upload over HTTP in the Lambda handler, tested in the Lambda container image.
+4. Upload over HTTP in the Lambda handler, tested in the Lambda container image. Done:
+   `POST /report?filename=name.csv` with the file as the raw body. Measured on 2026-11-29
+   in the local image (arm64): 33 MB of code and libraries; about 0.5 s for a 50,000 row,
+   1.2 MB file. The local emulator does not measure memory use.
 5. Web page and Vercel deployment.
 6. Present: README, diagram, demo GIF, portfolio, LinkedIn.
 
@@ -47,5 +50,4 @@ responses. Files are processed in memory and never stored.
 
 - Vercel plan terms. Limits seen on 2026-11-29 (search summary of the Vercel docs, to be
   confirmed in phase 5): request and response bodies 4.5 MB by default.
-- Installed size of ReportLab inside the Linux runtimes, and time and memory for the
-  largest accepted file.
+- Memory use for the largest accepted file, and size and speed inside the Vercel runtime.
