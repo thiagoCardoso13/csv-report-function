@@ -33,7 +33,9 @@ responses. Files are processed in memory and never stored.
 1. Core: read and validate CSV (size and row limits, delimiter and encoding detection,
    clear error messages). Done: 4 MB, 50,000 rows, 50 columns; UTF-8, UTF-16 with BOM or
    Windows-1252; comma, semicolon, tab or pipe.
-2. Analysis: column types, summary statistics, missing values.
+2. Analysis: column types, summary statistics, missing values. Done. A column is a number
+   or a date only if every present value parses; ambiguous dates are read day first; values
+   with currency or percent signs stay text.
 3. PDF report with charts.
 4. Upload over HTTP in the Lambda handler, tested in the Lambda container image.
 5. Web page and Vercel deployment.
