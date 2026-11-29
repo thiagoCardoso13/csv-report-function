@@ -4,7 +4,9 @@ Upload a CSV file and get back a PDF report with summary statistics and charts, 
 a serverless function.
 
 **Status:** the PDF report works from the command line and through the Lambda handler
-(tested locally, not deployed to AWS). A web page for uploads is ready to deploy on Vercel. See the [plan](docs/PLAN.md).
+(tested locally, not deployed to AWS). The web page and the function run on Vercel.
+
+**Live demo:** https://csv-report-function.vercel.app See the [plan](docs/PLAN.md).
 
 ## Run the tests
 

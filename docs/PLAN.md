@@ -44,7 +44,8 @@ responses. Files are processed in memory and never stored.
    in the local image (arm64): 33 MB of code and libraries; about 0.5 s for a 50,000 row,
    1.2 MB file. The local emulator does not measure memory use.
 5. Web page and Vercel deployment. Page (`public/`) and function (`api/report.py`) work with
-   the local stand-in server.
+   the local stand-in server. Deployed on 2026-11-29 to https://csv-report-function.vercel.app;
+   checked online: example report, 400 and 413 errors, a 50,000 row file (about 1.7 s).
 6. Present: README, diagram, demo GIF, portfolio, LinkedIn.
 
 ## To verify before relying on it
@@ -52,4 +53,4 @@ responses. Files are processed in memory and never stored.
 - Checked in the Vercel docs and terms on 2026-11-29: request and response bodies 4.5 MB,
   Python 3.12 by default, files under `api/` become functions, the free plan is for personal
   or non-commercial use only.
-- Memory use for the largest accepted file, and size and speed inside the Vercel runtime.
+- Memory use for the largest accepted file, and bundle size inside the Vercel runtime.
